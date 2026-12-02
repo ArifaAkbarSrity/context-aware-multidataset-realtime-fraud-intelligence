@@ -218,3 +218,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ==========================================
+# CA-FRIS Project Specific Ignores
+# ==========================================
+
+# Data folders (Raw & Processed)
+data/raw/
+data/processed/
+data/external/
+# Logs and ML runs
+logs/
+mlruns/
+
+# Trained Models
+models/

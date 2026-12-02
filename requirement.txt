@@ -1,6 +1,21 @@
 pandas
 numpy
 scikit-learn
-matplotlib
+xgboost
+lightgbm
 imbalanced-learn
+
+# Visualization & EDA
+matplotlib
+seaborn
+plotly
+
+# Configuration & Utilities
+pyyaml
+python-dotenv
+tqdm
+
+# Explainability 
+shap
+
 -e .
